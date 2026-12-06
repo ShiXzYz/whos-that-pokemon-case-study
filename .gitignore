@@ -1,0 +1,19 @@
+# --- Copyrighted Pokémon images (© The Pokémon Company) - never commit ---
+# Rebuild locally with: python SCRIPTS/00_build_dataset.py
+DATA/raw/
+DATA/images/
+
+# Figures that display Pokémon artwork in color (generated locally)
+OUTPUT/figures/eda_sample_grid.png
+OUTPUT/figures/gradcam/color/
+OUTPUT/figures/gradcam/gradcam_grid_color.png
+
+# Trained model weights (~45 MB each; recreated by 03_train_cnn.py)
+MODEL/
+
+# --- Environment / OS clutter ---
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
