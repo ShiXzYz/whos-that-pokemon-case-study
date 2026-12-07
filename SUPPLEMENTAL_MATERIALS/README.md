@@ -1,13 +1,13 @@
 # Supplemental Materials
 
-Two readings come with the printed case study, plus a glossary and optional extras. **(1)** An explainer on how *people* learn to recognize Pokémon. **(2)** A technical article on how CNNs work. Both are free to read online. CNN Explainer is MIT-licensed, so a printed copy is included here. The NOVA article is linked only, because PBS owns its copyright.
+Two readings come with the printed case study, plus a glossary and optional extras. **(1)** An explainer on how *people* learn to recognize Pokémon. **(2)** A technical article on how CNNs work. Both are free to read online. CNN Explainer is MIT-licensed, so a printed copy is included here. The NOVA article is linked only, because PBS owns its copyright. [`NOVA_explainer.md`](NOVA_explainer.md) has the citation and the link.
 
 ## 1. Explainer: your brain has a Pokémon region
 
 **K. J. Wu**, "Pokémon characters activate a special region in the brains of veteran players," *NOVA Next*, PBS, May 7, 2019.
 
 - **Link:** <https://www.pbs.org/wgbh/nova/article/pokemon-brain-region/>
-- **Printed:** about 3 pages
+- **Printed:** about 3 pages. Citation and copyright note: [`NOVA_explainer.md`](NOVA_explainer.md)
 
 **Why it's here:** Stanford researchers scanned the brains of adults who played Pokémon nonstop as kids, while they looked at all 151 original Pokémon. Those players had a small patch of visual cortex that lit up for Pokémon specifically, and novices didn't. Years of staring at the same tiny Game Boy sprites trained a dedicated recognizer *in their heads*. In this case study you build the machine version: a model trained on those same old sprites. The question is whether it can still recognize Pokémon when the art style changes.
 

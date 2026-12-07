@@ -1,6 +1,7 @@
 # Name That Shadow: Can a Computer Guess the Pokémon?
 
-*A DS 4002 case study · GitHub repo: <https://github.com/ShiXzYz/whos-that-pokemon-case-study>*
+**A DS 4002 case study by Brian Ryu**  
+GitHub repo: <https://github.com/ShiXzYz/whos-that-pokemon-case-study>
 
 ## Welcome to Hollow Pixel. You're our first data scientist.
 
@@ -23,9 +24,9 @@ Nobody has actually checked. **You will.**
 ## Your mission
 
 1. **Build the dataset.** Turn 151 Pokémon from 14 art styles into color images *and* black silhouettes.
-2. **Set a baseline.** Find out how far a simple "most similar picture" method (k-nearest-neighbors) gets.
+2. **Size up the old approach.** See how far a simple "find the most similar picture" method gets.
 3. **Train two AI rivals.** Teach a pretrained image-recognition network (a CNN) once on color and once on silhouettes.
-4. **Give the final exam once.** Test both on the never-seen 3D style. The launch bar is **70% correct on the first guess**, and the AI has to clearly beat the simple baseline.
+4. **Give the final exam once.** Test both on the never-seen 3D style. Your AI has to **beat the old approach**.
 5. **Look inside the model's head.** Use heatmaps to see *what part of the shadow* the AI was looking at.
 
 ## What you'll hand in

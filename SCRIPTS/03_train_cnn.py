@@ -202,4 +202,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except NotImplementedError as e:   # an unfinished TODO: show the hint, skip the traceback
+        print(f"\nSTOPPED: {str(e).strip()}\nFill in that TODO, save the file, and run this step again.")
+        raise SystemExit(1)

@@ -83,6 +83,7 @@ whos-that-pokemon-case-study/
 │   └── requirements.txt
 └── SUPPLEMENTAL_MATERIALS/
     ├── README.md              <- the two readings (explainer + technical article) and extras
+    ├── NOVA_explainer.md      <- reading 1: citation + link (PBS copyright, so linked, not copied)
     ├── 2_Technical_CNN_Explainer.pdf <- printed CNN Explainer article (MIT License)
     ├── CNN_Explainer_LICENSE.txt
     └── glossary.md            <- CNN, transfer learning, top-k, McNemar, Grad-CAM... in plain words
@@ -96,7 +97,9 @@ The images come from the community-run [PokeAPI sprites repository](https://gith
 
 ## Where this came from
 
-This case study is adapted from a DS 4002 project by Brian Ryu, Keegan Jewell, and Nathan Nguyen (UVA, Fall 2026). Hollow Pixel, its staff, and the Name That Shadow app are made up for this exercise. This repo isn't affiliated with or endorsed by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.
+**Case study author:** Brian Ryu (DS 4002 CS3, an individual assignment).
+
+The case study is adapted from the group project "Who's That Pokémon? Identifying Pokémon from Shape Versus Color" (DS 4002 Project 3, UVA, Fall 2026) by **Brian Ryu, Keegan Jewell, and Nathan Nguyen**. The dataset builder, model, evaluation, and Grad-CAM code in `SCRIPTS/` come from that project, and the original group holds the copyright on them. Hollow Pixel, its staff, and the Name That Shadow app are made up for this exercise. This repo isn't affiliated with or endorsed by The Pokémon Company, Nintendo, Creatures Inc., or GAME FREAK inc.
 
 ## References
 
