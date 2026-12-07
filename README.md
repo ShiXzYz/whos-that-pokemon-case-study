@@ -69,8 +69,8 @@ The scripts pick the fastest hardware automatically: an NVIDIA GPU (CUDA), then 
 ```text
 whos-that-pokemon-case-study/
 ├── README.md                  <- you are here
-├── HOOK.md / HOOK.pdf         <- one-page mission brief
-├── RUBRIC.md / RUBRIC.pdf     <- purpose, task, and criteria for success
+├── HOOK.pdf                   <- one-page mission brief
+├── RUBRIC.pdf                 <- purpose, task, and criteria for success
 ├── LICENSE.md                 <- MIT for the code; Pokémon images are NOT included
 ├── DATA/
 │   ├── README.md              <- provenance, copyright note, data dictionary
