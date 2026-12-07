@@ -1,16 +1,19 @@
 # Supplemental Materials
 
-Two readings come with the printed case study, plus a glossary and optional extras. **(1)** A Pokémon explainer on where the "Who's That Pokémon?" idea comes from. **(2)** A technical article on how CNNs work. Both are free to read online. CNN Explainer is MIT-licensed, so a printed copy is included here. Bulbapedia is linked only.
+Two readings come with the printed case study, plus a glossary and optional extras. **(1)** An explainer on how *people* learn to recognize Pokémon. **(2)** A technical article on how CNNs work. Both are free to read online. CNN Explainer is MIT-licensed, so a printed copy is included here. The NOVA article is linked only, because PBS owns its copyright.
 
-## 1. Explainer: where the idea comes from, the "Who's That Pokémon?" segment
+## 1. Explainer: your brain has a Pokémon region
 
-**Bulbapedia**, "Who's That Pokémon?" (community encyclopedia article, revision 4570628, last edited 11 June 2026). Text available under [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/). Pokémon images on the page are © The Pokémon Company / Nintendo / Creatures / GAME FREAK.
+**K. J. Wu**, "Pokémon characters activate a special region in the brains of veteran players," *NOVA Next*, PBS, May 7, 2019.
 
-- **Link:** <https://bulbapedia.bulbagarden.net/wiki/Who%27s_That_Pok%C3%A9mon%3F> (the exact revision we used: <https://bulbapedia.bulbagarden.net/w/index.php?title=Who%27s_That_Pok%C3%A9mon%3F&oldid=4570628>)
+- **Link:** <https://www.pbs.org/wgbh/nova/article/pokemon-brain-region/>
+- **Printed:** about 3 pages
 
-**Why it's here:** Since 1997, the Pokémon anime has paused mid-episode to flash a black silhouette and ask viewers, "Who's that Pokémon?" This article covers the segment's history: the original Japanese version, how the format changed across series (multiple-choice silhouette flashcards in *XY*, and a zoomed-in body part instead of a silhouette in *Journeys*), and how it became a meme. Millions of kids learned to name Pokémon from their outlines alone. That's the bet behind Hollow Pixel's *Name That Shadow* mode, and the question your case study asks of a computer.
+**Why it's here:** Stanford researchers scanned the brains of adults who played Pokémon nonstop as kids, while they looked at all 151 original Pokémon. Those players had a small patch of visual cortex that lit up for Pokémon specifically, and novices didn't. Years of staring at the same tiny Game Boy sprites trained a dedicated recognizer *in their heads*. In this case study you build the machine version: a model trained on those same old sprites. The question is whether it can still recognize Pokémon when the art style changes.
 
-**Read for:** what information a silhouette keeps and what it throws away, and why the segment's designers thought shape alone was enough of a clue. Keep that in mind when you write your "guess first" prediction.
+**Read for:**
+- How the brain learns to recognize a category of images from repeated exposure. Compare that with how your CNN learns from the training sprites.
+- Why the researchers called Pokémon "the perfect natural experiment." Hundreds of similar-looking characters is exactly what makes your classification task hard.
 
 ## 2. Technical article: CNN Explainer
 
@@ -35,6 +38,8 @@ Rubric row 5 asks you to use it when you explain your Grad-CAM heatmaps.
 
 ## Optional extras (not printed)
 
+- **The "Who's That Pokémon?" segment:** Bulbapedia, "Who's That Pokémon?" <https://bulbapedia.bulbagarden.net/wiki/Who%27s_That_Pok%C3%A9mon%3F> (text under CC BY-NC-SA 2.5). The history of the anime's silhouette quiz, which inspired this case study.
+- **The original study behind reading 1:** J. Gomez, M. Barnett, and K. Grill-Spector, "Extensive childhood experience with Pokémon suggests eccentricity drives organization of visual cortex," *Nature Human Behaviour* 3, 611–624, 2019.
 - **Someone else's Pokémon CNN:** H. M. Soares, "Who is that neural network?" *Journal of Geek Studies* 4(1): 24–38, 2017. <https://jgeekstudies.org/2017/03/12/who-is-that-neural-network/>. A fun, informal paper that trains a CNN to predict Pokémon *types* from sprites. He suspects his model leans on color. Read it **after** you finish, and compare it with your results.
 - **Shape vs. texture in ImageNet CNNs:** R. Geirhos *et al.*, "ImageNet-trained CNNs are biased towards texture; increasing shape bias improves accuracy and robustness," *ICLR* 2019. <https://arxiv.org/abs/1811.12231>. A research paper on the bigger question behind this case study: do CNNs recognize objects by shape or by texture? It's a good read if you finish early or want to go deeper in your interpretation.
 - **Grad-CAM paper:** R. R. Selvaraju *et al.*, *ICCV* 2017. <https://arxiv.org/abs/1610.02391>. This is where the heatmaps in `05_gradcam.py` come from.

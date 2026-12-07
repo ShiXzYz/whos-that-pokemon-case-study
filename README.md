@@ -100,7 +100,7 @@ This case study is adapted from a DS 4002 project by Brian Ryu, Keegan Jewell, a
 
 ## References
 
-1. Bulbapedia, "Who's That Pokémon?" [Online]. <https://bulbapedia.bulbagarden.net/wiki/Who%27s_That_Pok%C3%A9mon%3F>
+1. K. J. Wu, "Pokémon characters activate a special region in the brains of veteran players," *NOVA Next*, PBS, May 7, 2019. <https://www.pbs.org/wgbh/nova/article/pokemon-brain-region/>
 2. Z. J. Wang *et al.*, "CNN Explainer: Learning convolutional neural networks with interactive visualization," *IEEE TVCG*, 2021. <https://poloclub.github.io/cnn-explainer/>
 3. K. He, X. Zhang, S. Ren, and J. Sun, "Deep residual learning for image recognition," *CVPR*, 2016.
 4. R. R. Selvaraju *et al.*, "Grad-CAM: Visual explanations from deep networks via gradient-based localization," *ICCV*, 2017. <https://arxiv.org/abs/1610.02391>
