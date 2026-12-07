@@ -36,6 +36,11 @@ Then write your recommendation to the CEO (see the rubric).
 
 Colab deletes files when the session ends, so download your `OUTPUT/` folder before you close the tab.
 
+**No GPU available?** Colab's free GPU time is limited and isn't guaranteed. If you get a "no compute units" message, you have three options:
+- Use a CPU runtime (training takes about 30–60 minutes per model).
+- Try again later. The free GPU time usually resets within a day.
+- Run the notebook on your own computer (Option B). Apple-silicon Macs use their built-in GPU.
+
 ### Option B: Your own computer
 
 You need Python 3.10+ and `git`. Run every command **from the repository root**:
